@@ -1,0 +1,44 @@
+# Raw and processed datasets
+datasets/
+MachineLearningCVE/
+MachineLearningCSV.zip
+MachineLearningCVE.zip
+*.npz
+*.npy
+*.pcap
+*.pcapng
+labels_train.csv
+labels_val.csv
+labels_test.csv
+
+# Keep the reproducibility manifest
+processed/*
+!processed/split_manifest.json
+
+# Trained models (generated locally)
+models/*.pt
+models/*.pth
+models/*.joblib
+models/*.pkl
+
+# Python and Jupyter temporary files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Other temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Old files from failed attempts
+old\
+*.zip
