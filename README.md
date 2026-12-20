@@ -49,6 +49,7 @@ Additional dependency versions are listed in requirements-task34.txt.
 
 ## Hardware
 
+For task 3 and 4:
 - CPU: Intel Core i5-8600K
 - RAM: 32 GB
 - GPU: NVIDIA GeForce RTX 3050
@@ -84,7 +85,3 @@ specified hardware, excluding preprocessing.
 
 The test set is reserved for Task 5.
 
-## References and disclosure
-
-List the dataset source, relevant publications, reused code,
-and any instructor-approved AI assistance here.
