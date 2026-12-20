@@ -1,0 +1,7 @@
+model,parameters,validation_PR_AUC,training_seconds
+Logistic Regression,{'C': 0.1},0.9772202855896155,2.4395088000019314
+Logistic Regression,{'C': 1.0},0.9840791786790547,5.127821300004143
+Logistic Regression,{'C': 10.0},0.9875470114827729,5.7289755000092555
+Gradient Boosting,"{'max_leaf_nodes': 31, 'learning_rate': 0.1, 'max_iter': 100}",0.9999000591286143,2.4161351999937324
+Gradient Boosting,"{'max_leaf_nodes': 63, 'learning_rate': 0.1, 'max_iter': 100}",0.9999012073962363,3.594378899986623
+Gradient Boosting,"{'max_leaf_nodes': 31, 'learning_rate': 0.05, 'max_iter': 200}",0.9999009024462666,4.5414863000041805
