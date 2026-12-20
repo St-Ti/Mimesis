@@ -1,0 +1,3 @@
+definition,test_rows_matching_train,test_rows,fraction
+Exact raw feature vector (label ignored),58676,424612,0.13818733337729502
+Exact raw row including original label,58547,424612,0.1378835266078208

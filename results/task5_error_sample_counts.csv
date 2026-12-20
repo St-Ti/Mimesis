@@ -1,0 +1,4 @@
+error,label,inspected_count
+FN,Bot,3
+FN,DoS Hulk,2
+FP,BENIGN,5
