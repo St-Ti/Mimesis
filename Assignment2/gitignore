@@ -1,0 +1,24 @@
+# Assignment 2 local data (do not commit full datasets or case pack)
+/datasets/
+/local_analysis/
+/case_pack/
+/case-pack/
+PhiUSIIL_Phishing_URL_Dataset.csv
+Event_traces.csv
+anomaly_label.csv
+HDFS.log_templates.csv
+HDFS_templates.csv
+HDFS_v1.zip
+
+# Local environments and generated caches
+.venv/
+venv/
+env/
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+Thumbs.db
+
+# Keep the submitted .ipynb, .pt, .joblib, CSV results, JSON and PDF files.
