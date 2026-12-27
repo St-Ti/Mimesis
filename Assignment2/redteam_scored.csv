@@ -1,0 +1,11 @@
+url,intent,technique,score,alert,fooled
+https://www.rewildingargentina.org,evasion,"compromised_legit_domain (real train URL, no trailing /)",0.0007,0,True
+https://www.sfnmjournal.com,evasion,"compromised_legit_domain (real train URL, no trailing /)",0.004,0,True
+https://www.southbankmosaics.com,evasion,"compromised_legit_domain (real train URL, no trailing /)",0.005,0,True
+https://www.uni-mainz.de,evasion,"compromised_legit_domain (real train URL, no trailing /)",0.0059,0,True
+https://www.voicefmradio.co.uk,evasion,"compromised_legit_domain (real train URL, no trailing /)",0.0019,0,True
+https://www.example.org/blog/2024/12/27/article-about-security,false_alarm,long_path,1.0,1,True
+https://www.example.com/a/b/c/d/e/f/g/h/i,false_alarm,long_path,1.0,1,True
+https://www.my-site.example.co.uk/products/list,false_alarm,hyphens + subdomain,0.9998,1,True
+https://www.example.info/contact-us,false_alarm,hyphens + tld_info,0.9996,1,True
+https://www.example.net/static/images/logo.png,false_alarm,long_path + file_ext,1.0,1,True
