@@ -1,0 +1,11 @@
+url,intent,technique,score,alert
+https://www.rewildingargentina.org,evasion,"compromised_legit_domain (real train URL, no trailing /)",0.0006960853352211416,0
+https://www.sfnmjournal.com,evasion,"compromised_legit_domain (real train URL, no trailing /)",0.004028272815048695,0
+https://www.southbankmosaics.com,evasion,"compromised_legit_domain (real train URL, no trailing /)",0.004990145564079285,0
+https://www.uni-mainz.de,evasion,"compromised_legit_domain (real train URL, no trailing /)",0.005928410217165947,0
+https://www.voicefmradio.co.uk,evasion,"compromised_legit_domain (real train URL, no trailing /)",0.0018828032771125436,0
+https://www.example.org/blog/2024/12/27/article-about-security,false_alarm,long_path,1.0,1
+https://www.example.com/a/b/c/d/e/f/g/h/i,false_alarm,long_path,1.0,1
+https://www.my-site.example.co.uk/products/list,false_alarm,hyphens + subdomain,0.9997901320457458,1
+https://www.example.info/contact-us,false_alarm,hyphens + tld_info,0.9995915293693542,1
+https://www.example.net/static/images/logo.png,false_alarm,long_path + file_ext,0.9999809265136719,1

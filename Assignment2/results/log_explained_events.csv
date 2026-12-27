@@ -1,0 +1,35 @@
+BlockId,Event ID,Count,Event template,Normal train blocks (%),Anomaly train blocks (%)
+blk_6716074174884629598,E5,3,[*]Receiving block[*]src:[*]dest:[*],100.0,100.0
+blk_6716074174884629598,E22,1,[*]BLOCK* NameSystem[*]allocateBlock:[*],100.0,100.0
+blk_6716074174884629598,E11,3,[*]PacketResponder[*]for block[*]terminating[*],100.0,63.40273259596617
+blk_6716074174884629598,E9,3,[*]Received block[*]of size[*]from[*],100.0,63.305139882888746
+blk_6716074174884629598,E26,4,[*]BLOCK* NameSystem[*]addStoredBlock: blockMap updated:[*]is added to[*]size[*],100.0,63.305139882888746
+blk_6716074174884629598,E4,2,[*]Got exception while serving[*]to[*],22.48690226242568,17.89199739752765
+blk_6716074174884629598,E3,1,[*]Served block[*]to[*],23.82512803406393,20.88484059856864
+blk_6716074174884629598,E2,2,[*]Verification succeeded for[*],14.355512823028471,11.906310995445674
+blk_6716074174884629598,E23,3,[*]BLOCK* NameSystem[*]delete:[*]is added to invalidSet of[*],81.2717069246316,61.450878334417695
+blk_6716074174884629598,E21,3,[*]Deleting block[*]file[*],81.59252791240704,61.87378009108653
+blk_6716074174884629598,E28,1,[*]BLOCK* NameSystem[*]addStoredBlock: addStoredBlock request received for[*]on[*]size[*]But it does not belong to any file[*],0.002943311814453623,6.60377358490566
+blk_-8751240749508132850,E5,5,[*]Receiving block[*]src:[*]dest:[*],100.0,100.0
+blk_-8751240749508132850,E22,1,[*]BLOCK* NameSystem[*]allocateBlock:[*],100.0,100.0
+blk_-8751240749508132850,E11,3,[*]PacketResponder[*]for block[*]terminating[*],100.0,63.40273259596617
+blk_-8751240749508132850,E9,3,[*]Received block[*]of size[*]from[*],100.0,63.305139882888746
+blk_-8751240749508132850,E26,7,[*]BLOCK* NameSystem[*]addStoredBlock: blockMap updated:[*]is added to[*]size[*],100.0,63.305139882888746
+blk_-8751240749508132850,E4,2,[*]Got exception while serving[*]to[*],22.48690226242568,17.89199739752765
+blk_-8751240749508132850,E3,1,[*]Served block[*]to[*],23.82512803406393,20.88484059856864
+blk_-8751240749508132850,E25,2,[*]BLOCK* ask[*]to replicate[*]to[*],0.36300845711594687,20.949902407286924
+blk_-8751240749508132850,E18,2,[*]Starting thread to transfer block[*]to[*],0.36300845711594687,20.949902407286924
+blk_-8751240749508132850,E6,2,[*]Received block[*]src:[*]dest:[*]of size[*],0.36300845711594687,20.787247885491215
+blk_-8751240749508132850,E16,2,[*]:Transmitted block[*]to[*],0.36300845711594687,20.787247885491215
+blk_-8751240749508132850,E21,5,[*]Deleting block[*]file[*],81.59252791240704,61.87378009108653
+blk_-8751240749508132850,E23,3,[*]BLOCK* NameSystem[*]delete:[*]is added to invalidSet of[*],81.2717069246316,61.450878334417695
+blk_8369903806697250972,E22,1,[*]BLOCK* NameSystem[*]allocateBlock:[*],100.0,100.0
+blk_8369903806697250972,E5,3,[*]Receiving block[*]src:[*]dest:[*],100.0,100.0
+blk_8369903806697250972,E26,3,[*]BLOCK* NameSystem[*]addStoredBlock: blockMap updated:[*]is added to[*]size[*],100.0,63.305139882888746
+blk_8369903806697250972,E11,3,[*]PacketResponder[*]for block[*]terminating[*],100.0,63.40273259596617
+blk_8369903806697250972,E9,3,[*]Received block[*]of size[*]from[*],100.0,63.305139882888746
+blk_8369903806697250972,E3,6,[*]Served block[*]to[*],23.82512803406393,20.88484059856864
+blk_8369903806697250972,E4,3,[*]Got exception while serving[*]to[*],22.48690226242568,17.89199739752765
+blk_8369903806697250972,E23,3,[*]BLOCK* NameSystem[*]delete:[*]is added to invalidSet of[*],81.2717069246316,61.450878334417695
+blk_8369903806697250972,E21,3,[*]Deleting block[*]file[*],81.59252791240704,61.87378009108653
+blk_8369903806697250972,E20,1,[*]Unexpected error trying to delete block[*]BlockInfo not found in volumeMap[*],0.041206365402350724,31.489915419648668

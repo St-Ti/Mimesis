@@ -1,0 +1,3 @@
+,blocks,anomalies,normal,percent_of_test
+Seen exact sequence in train,21650,465,21185,96.22222222222223
+Unseen exact sequence,850,194,656,3.7777777777777777
